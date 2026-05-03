@@ -1,0 +1,32 @@
+# Spam Detection using Machine Learning
+
+## 📌 Project Overview
+This project detects whether a message is spam or not using machine learning.
+
+## ⚙️ Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+
+## 🤖 Model Used
+- Logistic Regression
+
+## 📊 Features
+- Converts text messages into numerical data
+- Classifies messages as Spam (1) or Not Spam (0)
+
+## 🧠 ML Workflow
+- Data collection
+- Text preprocessing
+- Feature extraction (CountVectorizer)
+- Train-test split
+- Model training
+- Prediction
+
+## 🚀 Future Improvements
+- Use larger dataset
+- Improve accuracy
+- Try advanced models
+
+## 👨‍💻 Author
+Karthik
